@@ -6,8 +6,8 @@ XYZ bank wants an automatic coin sorting and counting machine and which can also
 |si.no|Questions|anwers|objectives/fuctions/constraint|
 |-----|---------|------|------------------------------|
 |1.|Do you need what type of machine|semi-automatic|
-|2.|What should be the size of machine|3ft*2ft*2ft|
-|3.|What should be the weight of the machine|3kg|
+|2.|What should be the size of machine|3ft 2ft 2ft|
+|3.|What should be the weight of the machine|2.5-3kg|
 |4.|On which base(size of coins or value of coins)machine should count the coins|size of coins|
 |5.|How much machine can cost|within 3500|
 |6.|What should be the color of the machine|any color|
