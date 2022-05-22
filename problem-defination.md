@@ -13,8 +13,8 @@ XYZ bank wants an automatic coin sorting and counting machine and which can also
 |6.|What should be the color of the machine|any color|
 |7.|Do you need sound system in the machine|
 |8.|do you need light system in the machine|
-|9.|Machine should be portable or fixed|
-|10.|Do you need battery system or electric|
-|11.|What material should be used|
+|9.|Machine should be portable or fixed|fixed|
+|10.|Do you need battery system or electric|electric based|
+|11.|What material should be used|metal+plastic|
 |12.|Do you need any indication|
-|13.|within how many days material should be ready|
+|13.|within how many days material should be ready|within 60 days|
